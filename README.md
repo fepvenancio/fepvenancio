@@ -1,53 +1,21 @@
-<h1 align="center">Hi 👋, I'm Filipe Venancio</h1>
-<h3 align="center">End-to-end Web3 Architect & Tech Lead</h3>
-<p align="center">
-  <a href="https://fven.xyz/"><img src="https://img.shields.io/badge/Status-OPEN_TO_NEW_OPPORTUNITIES-10b981?style=for-the-badge" alt="Open to new opportunities"></a>
-</p>
+# Filipe Venancio
 
-<p align="center">
-  <a href="https://x.com/filipeV3nancio"><img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white" alt="X"></a>
-  <a href="https://www.linkedin.com/in/fepvenancio/"><img src="https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://wa.me/447393393071"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-  <a href="https://medium.com/@v3n"><img src="https://img.shields.io/badge/medium-fff?style=for-the-badge&logo=medium&logoColor=black" alt="Medium"></a>
-  <a href="https://www.kaggle.com/fvenancio"><img src="https://img.shields.io/badge/Kaggle-035a7d?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
-  <a href="https://fven.xyz/"><img src="https://img.shields.io/badge/Website-blue?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"></a>
-</p>
+Smart contract engineer. I write vaults, stablecoins, smart accounts, and the cross-chain plumbing between them.
 
----
+Shipping code since 2008, first building ERP systems for 300+ companies in Angola. In crypto since 2020.
 
-### 📖 About Me
+- **Now:** Smart Contract Engineer at State Street.
+- **Standards:** Author of [ERC-8473: uRWA Policy](https://eips.ethereum.org/EIPS/eip-8473), a standard interface between an ERC-7943 token and the external policy contract that makes its compliance decisions. The [reference implementation](https://github.com/fepvenancio/urwa-policy) is public.
+- **Before:** Tech Lead at [Keyrock](https://keyrock.com/), where I architected the [KAM Protocol](https://github.com/turingcapitalgroup/kam/), an institutional asset management system with ERC-4337 smart accounts and cross-chain settlement. CTO at [Veris Labs](https://verislabs.com), where I led a 7-person engineering team and built Unlockd (RWA lending) and MetaVault to $1M+ TVL.
 
-I am a seasoned developer with a diverse background, moving from scaling business solutions for **300+ companies in Angola** to architecting **Web3 and EVM-native protocols** in Europe since 2020. 
+I care about code that works, systems that don't lose people's money, and keeping things simple.
 
-- 🚀 **Most Recently:** **Web3 Tech Lead** at [Keyrock](https://keyrock.eu/) building the [KAM Protocol](https://github.com/turingcapitalgroup/kam/), an institutional asset management ecosystem featuring smart accounts (ERC4337) and cross-chain settlement.
-- 🏗️ **Past Work:** CTO at [VerisLabs](https://verislabs.com), where I architected [Unlockd](https://unlockd.finance) (RWA Lending) and MetaVault to $1M+ TVL. Directed a 7-person cross-functional engineering team.
-- 💡 **Passion:** Open-source enthusiast, Hackathon lover, and community knowledge sharing.
+### Stack
 
----
+**Smart contracts:** Solidity, Foundry, Soldeer, LayerZero, Safe, ERC-4337, ERC-4626
 
-### 🛠️ Tech Stack & Tools
+**Everything else:** TypeScript, Go, Python, C#, Bun, Node.js, Next.js, PostgreSQL, MongoDB, AWS, GitHub Actions, Vercel
 
-| Category | Tools |
-| :--- | :--- |
-| **DeFi & Smart Contracts** | ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=flat-square&logo=solidity&logoColor=white) ![Foundry](https://img.shields.io/badge/Foundry-black.svg?style=flat-square) ![Soldeer](https://img.shields.io/badge/Soldeer-orange.svg?style=flat-square) ![LayerZero](https://img.shields.io/badge/LayerZero-black.svg?style=flat-square) ![ERC4337](https://img.shields.io/badge/ERC4337-blue.svg?style=flat-square) ![ERC4626](https://img.shields.io/badge/ERC4626-purple.svg?style=flat-square) ![Safe](https://img.shields.io/badge/Safe-green.svg?style=flat-square) |
-| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white) ![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=flat-square&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=flat-square&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=flat-square&logo=csharp&logoColor=white) |
-| **Frameworks** | ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=flat-square&logo=bun&logoColor=white) ![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=.net&logoColor=white) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white) |
-| **Infrastructure** | ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
+### Links
 
-
-
----
-
-### 🤝 Connect & Socials
-
-<p align="center">
-  <a href="https://github.com/fepvenancio?tab=followers">
-    <img src="https://img.shields.io/github/followers/fepvenancio?label=Followers&logo=github&style=for-the-badge&color=2ecc71" alt="Followers" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=fepvenancio&color=10b981&style=for-the-badge" alt="Profile Views" />
-</p>
-
-<p align="center">
-  <b>Soft Skills:</b> End-to-end Architecture • Smart Contract Auditing • Leadership • Problem-solving • Cross-functional Integration
-</p>
+[fven.xyz](https://fven.xyz/) · [LinkedIn](https://linkedin.com/in/fven) · [X](https://x.com/filipeV3nancio) · [Medium](https://medium.com/@v3n) · [Kaggle](https://www.kaggle.com/fvenancio)
